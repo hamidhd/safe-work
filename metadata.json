@@ -1,0 +1,6 @@
+{
+  "name": "Danial Steel HSE Management System",
+  "description": "Comprehensive Health, Safety, and Environmental (HSE) management system for desktop, mobile, and web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
